@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>C-Test</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <hr>
+    <div class="content" id="quiz-text">
+        The invention of the printing press changed how information spread across Europe. 
+        
+        Be<input type="text" data-answer="f" maxlength="1"><input type="text" data-answer="o" maxlength="1"><input type="text" data-answer="r" maxlength="1"><input type="text" data-answer="e" maxlength="1"> 
+        this mac<input type="text" data-answer="h" maxlength="1"><input type="text" data-answer="i" maxlength="1"><input type="text" data-answer="n" maxlength="1"><input type="text" data-answer="e" maxlength="1">, 
+        books we<input type="text" data-answer="r" maxlength="1"><input type="text" data-answer="e" maxlength="1"> 
+        copied by ha<input type="text" data-answer="n" maxlength="1"><input type="text" data-answer="d" maxlength="1">, 
+        which to<input type="text" data-answer="o" maxlength="1"><input type="text" data-answer="k" maxlength="1"> months. 
+        
+        Wi<input type="text" data-answer="t" maxlength="1"><input type="text" data-answer="h" maxlength="1"> 
+        movable me<input type="text" data-answer="t" maxlength="1"><input type="text" data-answer="a" maxlength="1"><input type="text" data-answer="l" maxlength="1"> 
+        letters, pri<input type="text" data-answer="n" maxlength="1"><input type="text" data-answer="t" maxlength="1"><input type="text" data-answer="e" maxlength="1"><input type="text" data-answer="r" maxlength="1"><input type="text" data-answer="s" maxlength="1"> 
+        could ma<input type="text" data-answer="k" maxlength="1"><input type="text" data-answer="e" maxlength="1"> 
+        many co<input type="text" data-answer="p" maxlength="1"><input type="text" data-answer="i" maxlength="1"><input type="text" data-answer="e" maxlength="1"><input type="text" data-answer="s" maxlength="1"> 
+        quickly and at lower cost. 
+        
+        As more people learned to read, ideas about science and government reached wider audiences. 
+        This new access to knowledge encouraged discussion and discovery, marking one of the most important turning points in human progress.
+    </div>
+
+    <div class="btn-group">
+        <button id="check-btn" class="check-btn">Check</button>
+        <button id="reset-btn" class="reset-btn">Reset</button>
+        <button id="show-btn" class="show-btn">Show Original</button>
+    </div>
+
+    <div id="result"></div>
+    <div id="original-text">
+        The invention of the printing press changed how information spread across Europe.
+        <span class="highlight-word">Before</span> this <span class="highlight-word">machine</span>, books <span class="highlight-word">were</span> copied by <span class="highlight-word">hand</span>, which <span class="highlight-word">took</span> months.
+        <span class="highlight-word">With</span> movable <span class="highlight-word">metal</span> letters, <span class="highlight-word">printers</span> could <span class="highlight-word">make</span> many <span class="highlight-word">copies</span> quickly and at lower cost.
+        As more people learned to read, ideas about science and government reached wider audiences.
+        This new access to knowledge encouraged discussion and discovery, marking one of the most important turning points in human progress.
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

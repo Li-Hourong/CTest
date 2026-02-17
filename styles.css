@@ -1,0 +1,110 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.8;
+    padding: 40px;
+    background-color: #f4f7f6;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #2c3e50;
+    text-align: center;
+}
+
+.content {
+    font-size: 18px;
+    letter-spacing: 0.5px;
+}
+
+input {
+    border: none;
+    border-bottom: 2px solid #3498db;
+    outline: none;
+    font-size: 18px;
+    color: #2c3e50;
+    width: 20px;
+    padding: 0;
+    margin: 0 1px;
+    text-align: center;
+    transition: all 0.3s;
+}
+
+input:focus {
+    background-color: #ebf5fb;
+}
+
+input.correct {
+    border-bottom-color: #27ae60;
+    color: #27ae60;
+    font-weight: bold;
+}
+
+input.wrong {
+    border-bottom-color: #e74c3c;
+    color: #e74c3c;
+}
+
+.btn-group {
+    margin-top: 30px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    margin: 0 10px;
+    transition: opacity 0.2s;
+}
+
+.check-btn {
+    background-color: #3498db;
+    color: white;
+}
+
+.reset-btn {
+    background-color: #95a5a6;
+    color: white;
+}
+
+.show-btn {
+    background-color: #2ecc71;
+    color: white;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+#result {
+    margin-top: 20px;
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+#original-text {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8fbff;
+    border-left: 4px solid #3498db;
+    display: none;
+}
+
+.highlight-word {
+    background-color: #fff3a3;
+    font-weight: bold;
+    padding: 0 2px;
+    border-radius: 3px;
+}
